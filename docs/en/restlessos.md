@@ -38,4 +38,17 @@ adb shell getprop sys.boot_completed
 
 From the repository root, run `sh scripts/verify-restlessos.sh` with the booted Moto selected in ADB. The script reads six properties in one Android shell without root. Exit 0 means all six match the historical checkpoint, 1 indicates a difference, and 2 indicates an unavailable prerequisite or property. ADB transport failures may also return a nonzero status. Matching values alone cannot establish image provenance.
 
+## Live device check · November 27, 2026
+
+The owner ran the pinned verifier from the ThinkPad against the booted Moto. Its Git blob hash matched `3ae5a367fbdacfeab701f967c2e797070d7f2622` before execution. All six readings matched.
+
+| Android property | Observed value |
+| --- | --- |
+| `sys.boot_completed` | `1` |
+| `ro.product.cpu.abi` | `arm64-v8a` |
+| `ro.build.version.sdk` | `36` |
+| `ro.vendor.build.version.sdk` | `33` |
+| `ro.boot.slot_suffix` | `_a` |
+| `ro.build.version.incremental` | `2026062300` |
+
 [Android GSI documentation](https://source.android.com/docs/core/tests/vts/gsi) · [Android bootloader state documentation](https://source.android.com/docs/core/architecture/bootloader/locking_unlocking)
