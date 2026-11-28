@@ -1,8 +1,14 @@
 ![RestlessOS Moto banner for the Moto G 2025](restlessosbanner.webp)
 
-# RestlessOS 16 on the Moto G 2025
+<h1 align="center">RestlessOS 16 on the Moto G 2025</h1>
 
-**BLACKARCH OPS — Research & Investigation**
+<p align="center"><strong>BLACKARCH OPS — Research &amp; Investigation</strong></p>
+
+<p align="center">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=white">
+  <img alt="Android 16" src="https://img.shields.io/badge/Android_16-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
+  <img alt="ADB" src="https://img.shields.io/badge/ADB-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
+</p>
 
 Device-specific installation and recovery notes for the Motorola Moto G 2025 (XT2513-1, `kansas`). The record covers the initial boot loop, the successful Android 16 GSI installation on slot A, local image hashes, and post-boot checks. Voice calls worked with the previous carrier according to the owner. Testing on the new carrier is pending the network unlock.
 
