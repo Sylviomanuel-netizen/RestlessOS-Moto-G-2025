@@ -5,9 +5,11 @@
 <p align="center"><strong>BLACKARCH OPS — Research &amp; Investigation</strong></p>
 
 <p align="center">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
   <img alt="Android 16" src="https://img.shields.io/badge/Android_16-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
   <img alt="ADB" src="https://img.shields.io/badge/ADB-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
+  <img alt="Motorola" src="https://img.shields.io/badge/Motorola-101015?style=for-the-badge&amp;logo=motorola&amp;logoColor=E82127">
+  <img alt="GSI" src="https://img.shields.io/badge/GSI-101015?style=for-the-badge&amp;logoColor=E82127">
 </p>
 
 Device-specific installation and recovery notes for the Motorola Moto G 2025 (XT2513-1, `kansas`). The record covers the initial boot loop, the successful Android 16 GSI installation on slot A, local image hashes, and post-boot checks. Voice calls worked with the previous carrier according to the owner. Testing on the new carrier is pending the network unlock.
@@ -27,3 +29,8 @@ sh scripts/verify-restlessos.sh
 The script reads six Android properties without root. This repository contains documentation and a verifier. The historical partition operations were specific to the recorded handset, and a complete stock restore remains unverified.
 
 For the native Linux chroot, encrypted SD-card launchers and Termux:X11 desktop, see [BlackArch Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android).
+
+
+## BLACKARCH OPS portfolio
+
+[Main profile](https://github.com/Sylviomanuel-netizen) · [BlackArch-Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android) · [BlackArch-OPS-Dotfiles](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Dotfiles) · [GrapheneOS-Installation-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide) · [GrapheneOS-Privacy-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Privacy-Guide.)
