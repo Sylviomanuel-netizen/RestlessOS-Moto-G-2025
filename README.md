@@ -1,3 +1,5 @@
+![RestlessOS Moto banner for the Moto G 2025](restlessosbanner.webp)
+
 # RestlessOS 16 on the Moto G 2025
 
 **BLACKARCH OPS — Research & Investigation**
