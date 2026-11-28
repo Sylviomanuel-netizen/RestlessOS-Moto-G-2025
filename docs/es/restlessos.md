@@ -38,4 +38,17 @@ adb shell getprop sys.boot_completed
 
 Desde la raíz del repositorio, ejecuta `sh scripts/verify-restlessos.sh` con el Moto encendido y seleccionado en ADB. El script lee seis propiedades en una sesión de Android sin root. El código 0 indica seis coincidencias con el registro histórico, 1 indica una diferencia y 2 indica que falta una herramienta, conexión autorizada o propiedad. Un fallo de transporte ADB también puede devolver un código distinto de cero. Las coincidencias por sí solas no acreditan el origen de la imagen.
 
+## Verificación en el dispositivo · 27 de noviembre de 2026
+
+El propietario ejecutó desde el ThinkPad una revisión fija del verificador con el Moto encendido. Antes de ejecutarlo, comprobó que el hash del archivo coincidía con el objeto Git `3ae5a367fbdacfeab701f967c2e797070d7f2622`. Las seis lecturas coincidieron.
+
+| Propiedad de Android | Valor observado |
+| --- | --- |
+| `sys.boot_completed` | `1` |
+| `ro.product.cpu.abi` | `arm64-v8a` |
+| `ro.build.version.sdk` | `36` |
+| `ro.vendor.build.version.sdk` | `33` |
+| `ro.boot.slot_suffix` | `_a` |
+| `ro.build.version.incremental` | `2026062300` |
+
 [Android GSI documentation](https://source.android.com/docs/core/tests/vts/gsi) · [Android bootloader state documentation](https://source.android.com/docs/core/architecture/bootloader/locking_unlocking)
