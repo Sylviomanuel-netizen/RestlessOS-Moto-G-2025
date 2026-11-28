@@ -10,6 +10,8 @@ Device-specific installation and recovery notes for the Motorola Moto G 2025 (XT
 - [Registro de instalación y recuperación en español](docs/es/restlessos.md)
 - [Read-only ADB verifier](scripts/verify-restlessos.sh)
 
+On November 27, 2026, the owner ran the verifier against the booted Moto G 2025. All six properties matched the historical checkpoint.
+
 From the repository root, with the booted Moto selected in ADB:
 
 ```sh
