@@ -14,6 +14,30 @@
 
 Device-specific installation and recovery notes for the Motorola Moto G 2025 (XT2513-1, `kansas`). The record covers the initial boot loop, the successful Android 16 GSI installation on slot A, local image hashes, and post-boot checks. Voice calls worked with the previous carrier according to the owner. Testing on the new carrier is pending the network unlock.
 
+## Device and research profile
+
+| **BLACKARCH OPS / DEVICE RECORD** | **VERIFIED OR DOCUMENTED DETAILS** |
+|:---|:---|
+| **Device** | Motorola Moto G 2025, XT2513-1 (`kansas`) |
+| **Architecture** | ARM64; Android Treble, virtual A/B and dynamic partitions |
+| **Recorded system** | RestlessOS / TrebleDroid Android 16, build `2026062300` |
+| **Observed configuration** | API 36; vendor API 33; active slot A |
+| **Historical result** | Android 16 GSI booted after a failed first attempt |
+| **Latest documented check** | November 27, 2026: six read-only ADB properties matched the recorded checkpoint |
+| **Open limitations** | Complete stock restore and new-carrier calling remain unverified |
+
+## Research and verification phases
+
+| **PHASE** | **DOCUMENTED ACTIVITY** | **REFERENCE** |
+|:---:|:---|:---|
+| **01** | Identify the device, partition layout and image hashes | [Installation record](docs/en/restlessos.md#image-identification) |
+| **02** | Record the first flash attempt and boot loop | [Installation record](docs/en/restlessos.md#installation-record) |
+| **03** | Document the successful device-specific retry | [Installation record](docs/en/restlessos.md#installation-record) |
+| **04** | Audit the running Android 16 system | [Read-only checks](docs/en/restlessos.md#read-only-checks-on-an-already-booted-phone) |
+| **05** | Compare six properties with the historical checkpoint | [Verifier](scripts/verify-restlessos.sh) |
+
+> **SAFETY / DEVICE-SPECIFIC RECORD:** The documented retry involved destructive partition operations and a data wipe. It is **not** a universal flashing procedure. The table summarizes historical evidence and does not authorize repeating those steps on another device.
+
 - [English installation and recovery record](docs/en/restlessos.md)
 - [Registro de instalación y recuperación en español](docs/es/restlessos.md)
 - [Read-only ADB verifier](scripts/verify-restlessos.sh)
