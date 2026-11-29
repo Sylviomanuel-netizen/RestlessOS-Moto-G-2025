@@ -9,7 +9,7 @@
   <img alt="Android 16" src="https://img.shields.io/badge/Android_16-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
   <img alt="ADB" src="https://img.shields.io/badge/ADB-101015?style=for-the-badge&amp;logo=android&amp;logoColor=E82127">
   <img alt="Motorola" src="https://img.shields.io/badge/Motorola-101015?style=for-the-badge&amp;logo=motorola&amp;logoColor=E82127">
-  <img alt="GSI" src="https://img.shields.io/badge/GSI-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="GSI" src="https://img.shields.io/badge/GSI-101015?style=for-the-badge&amp;logoColor=E82127&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNFODIxMjciIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI1IiB3aWR0aD0iMTgiIGhlaWdodD0iMTQiIHJ4PSIzIi8%2BPHBhdGggZD0iTTMgMTNoMThtLTEzIDNoMW0zIDBoMSIvPjwvc3ZnPg%3D%3D">
 </p>
 
 Device-specific installation and recovery notes for the Motorola Moto G 2025 (XT2513-1, `kansas`). The record covers the initial boot loop, the successful Android 16 GSI installation on slot A, local image hashes, and post-boot checks. Voice calls worked with the previous carrier according to the owner. Testing on the new carrier is pending the network unlock.
