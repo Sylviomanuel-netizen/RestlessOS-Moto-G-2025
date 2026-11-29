@@ -2,7 +2,7 @@
 
 <h1 align="center">RestlessOS 16 on the Moto G 2025</h1>
 
-<p align="center"><strong>BLACKARCH OPS — Research &amp; Investigation</strong></p>
+<p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
 
 <p align="center">
   <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
